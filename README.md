@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>Muhammad Nizam Al Jabbar Hidayatulloh</b> (<code>ZamzxKalcer</code> · <code>ZamzxReall</code>)<br />
-  Pelajar <b>X PPLG 1</b> SMKN 11 Semarang · Web, Unity Game Development, Python & Visual Design
+  Pelajar <b>SMKN 11 Semarang</b>  · Web, Unity Game Development, Python & Visual Design
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 ## Profil
 
 - **Nama:** Muhammad Nizam Al Jabbar Hidayatulloh (`ZamzxReall` / `NizamKalcer`)
-- **Pendidikan:** Kelas X PPLG 1 (Pengembangan Perangkat Lunak dan Gim), SMKN 11 Semarang
+- **Pendidikan:**  (Pengembangan Perangkat Lunak dan Gim), SMKN 11 Semarang
 - **Domisili:** Semarang, Indonesia
 - **Sistem Operasi & Tools:** Kali Linux, Windows, VS Code
 - **Bidang Garapan:** Aplikasi web interaktif, prototipe game di Unity, skrip Python, serta desain grafis berkarakter kontras tinggi.
