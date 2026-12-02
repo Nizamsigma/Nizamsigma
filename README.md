@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://kommodo.ai/i/Jj1pebnNZ9I6SyUrmY7f" width="100%" />
+<img src="https://cdn.phototourl.com/anon/2026-12-02-d95dc497-dd23-4558-a7f8-d5697938245d.jpg" width="100%" />
 
 <p align="center">
   <b>ZamzxKalcer / ZamzxReall — anak X PPLG 1 dari Semarang. Suka bikin web, ngulik game Unity, nulis script, sama bikin desain kontras tinggi.</b>
