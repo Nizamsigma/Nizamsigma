@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="[https://raw.githubusercontent.com/Nizamsigma/Nizamsigma/main/assets/zamzxkalcer_banner.png" alt="ZamzxKalcer](https://kommodo.ai/i/Jj1pebnNZ9I6SyUrmY7f)" width="100%" />
+<img src="https://kommodo.ai/i/Jj1pebnNZ9I6SyUrmY7f" width="100%" />
 
 <p align="center">
   <b>ZamzxKalcer / ZamzxReall — anak X PPLG 1 dari Semarang. Suka bikin web, ngulik game Unity, nulis script, sama bikin desain kontras tinggi.</b>
