@@ -3,7 +3,7 @@
 <img src="https://cdn.phototourl.com/anon/2026-12-02-d95dc497-dd23-4558-a7f8-d5697938245d.jpg" width="100%" />
 
 <p align="center">
-  <b>ZamzxKalcer / ZamzxReall — anak X PPLG 1 dari Semarang. Suka bikin web, ngulik game Unity, nulis script, sama bikin desain kontras tinggi.</b>
+  <b>ZamzxKalcer / ZamzxReall — anak SMKN 11 dari Semarang. Suka bikin web, ngulik game Unity, nulis script, sama bikin desain kontras tinggi.</b>
 </p>
 
 <p align="center">
@@ -18,8 +18,8 @@
 
 ## Siapa Gue
 
-- **Nama:** Muhammad Nizam Al Jabbar Hidayatulloh (`ZamzxReall` / `Fl4XO`)
-- **Sekolah:** X PPLG 1
+- **Nama:** Muhammad Nizam Al Jabbar Hidayatulloh (`ZamzxReall` / `NizamKalcer`)
+- **Sekolah:** SMKN 11 SEMARANG
 - **Kota:** Semarang
 - **Daily setup:** Kali Linux, Windows, VS Code
 - **Lagi sering ngulik:** web interaktif, game di Unity, script Python, dan desain/logo/poster merah-hitam.
