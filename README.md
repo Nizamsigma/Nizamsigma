@@ -1,61 +1,62 @@
 <div align="center">
 
-<img src="https://cdn.phototourl.com/anon/2026-12-02-d95dc497-dd23-4558-a7f8-d5697938245d.jpg" width="100%" />
+<img src="https://cdn.phototourl.com/anon/2026-12-02-d95dc497-dd23-4558-a7f8-d5697938245d.jpg" alt="ZamzxKalcer Banner" width="100%" />
 
 <p align="center">
-  <b>ZamzxKalcer / ZamzxReall — anak SMKN 11 dari Semarang. Suka bikin web, ngulik game Unity, nulis script, sama bikin desain kontras tinggi.</b>
+  <b>Muhammad Nizam Al Jabbar Hidayatulloh</b> (<code>ZamzxKalcer</code> · <code>ZamzxReall</code>)<br />
+  Pelajar <b>X PPLG 1</b> SMKN 11 Semarang · Web, Unity Game Development, Python & Visual Design
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Kelas-X%20PPLG%201-DC2626?style=for-the-badge" alt="X PPLG 1" />
+  <img src="https://img.shields.io/badge/Focus-Web%20%26%20Game%20Dev-DC2626?style=for-the-badge" alt="Focus" />
   <img src="https://img.shields.io/badge/OS-Kali%20Linux-557CF4?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Semarang-ID-111827?style=for-the-badge" alt="Semarang" />
+  <img src="https://img.shields.io/badge/Semarang-Indonesia-111827?style=for-the-badge" alt="Semarang, Indonesia" />
 </p>
 
 </div>
 
 ---
 
-## Siapa Gue
+## Profil
 
 - **Nama:** Muhammad Nizam Al Jabbar Hidayatulloh (`ZamzxReall` / `NizamKalcer`)
-- **Sekolah:** SMKN 11 SEMARANG
-- **Kota:** Semarang
-- **Daily setup:** Kali Linux, Windows, VS Code
-- **Lagi sering ngulik:** web interaktif, game di Unity, script Python, dan desain/logo/poster merah-hitam.
+- **Pendidikan:** Kelas X PPLG 1 (Pengembangan Perangkat Lunak dan Gim), SMKN 11 Semarang
+- **Domisili:** Semarang, Indonesia
+- **Lingkungan Kerja:** Kali Linux, Windows, VS Code
+- **Bidang Garapan:** Aplikasi web interaktif, prototipe game di Unity, skrip Python, serta desain grafis berkarakter kontras tinggi.
 
 ---
 
-## Yang Biasa Dipakai
+## Keahlian & Perangkat
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,cs,unity,kali,git,github,supabase,vscode&perline=6" alt="Skills" />
+<img src="https://skillicons.dev/icons?i=html,css,js,python,cs,unity,kali,git,github,supabase,vscode&perline=6" alt="Core Skills" />
 
 </div>
 
-- **Web:** HTML, CSS, JavaScript
-- **Game & code:** Python, C#, Unity
-- **OS & tools:** Kali Linux, Git, GitHub, VS Code
-- **Database:** Supabase
+- **Web:** HTML5, CSS3, JavaScript
+- **Game & Pemrograman:** Python, C#, Unity
+- **Sistem & Tools:** Kali Linux, Git, GitHub, VS Code
+- **Backend & Database:** Supabase
 
 ---
 
-## Hasil Ngulik & Visual
+## Showcase
 
 <p align="center">
-  <img src="./assets/showcase.png" alt="Showcase" width="680" />
+  <img src="./assets/showcase.png" alt="Project Showcase" width="680" />
 </p>
 
 ---
 
-## Proyek
+## Proyek Pilihan
 
-- **[EduKita](https://github.com/Nizamsigma/Edukita)** — Web belajar buat SD, SMP, SMA, sama SMK (DKV, PPLG, Animasi). Ada kuis acak harian, level sampai 100 + XP + title, edit profil, leaderboard, sama nyambung ke Supabase.
-- **Game Unity** — Prototipe game edukasi pakai UI nyawa 3 hati, sistem XP & level bertitel, plus stage per mapel.
-- **NizamKalcerStore** — Prototype storefront 1 halaman (HTML, CSS, JS) dengan katalog aset, alur bayar QRIS simulasi, dan papan skor transaksi.
-- **Python LRC Lyric** — Script lirik jalan di terminal yang sinkron sama waktu LRC.
-- **Desain & Visual** — Logo tim, papan klasemen, poster, dan icon game bernuansa gelap-merah.
+- **[EduKita](https://github.com/Nizamsigma/Edukita)** — Platform pembelajaran web multi-jenjang dan jurusan SMK (DKV, PPLG, Animasi) dengan kuis acak harian, sistem level 1–100, XP, gelar, profil kustom, papan peringkat, dan integrasi Supabase.
+- **Game Edukasi Unity** — Prototipe game edukasi berbasis Unity dengan UI *health* tiga hati, sistem level XP bertitel, serta tahapan per mata pelajaran.
+- **NizamKalcerStore** — Prototipe *web storefront* satu halaman (HTML, CSS, JS) dengan katalog aset, simulasi pembayaran QRIS, dan papan peringkat transaksi.
+- **Python LRC Lyric** — Skrip animasi lirik di terminal yang tersinkronisasi dengan *timestamp* LRC.
+- **Desain & Visual** — Pembuatan logo tim, papan peringkat, poster, dan ikon game dengan palet gelap-merah.
 
 ---
 
