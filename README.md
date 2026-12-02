@@ -9,7 +9,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Web%20%26%20Game%20Dev-DC2626?style=for-the-badge" alt="Focus" />
-  <img src="https://img.shields.io/badge/OS-Kali%20Linux-557CF4?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/OS-Kali%20Linux%20%26%20Windows-557CF4?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux & Windows" />
   <img src="https://img.shields.io/badge/Semarang-Indonesia-111827?style=for-the-badge" alt="Semarang, Indonesia" />
 </p>
 
@@ -22,7 +22,7 @@
 - **Nama:** Muhammad Nizam Al Jabbar Hidayatulloh (`ZamzxReall` / `NizamKalcer`)
 - **Pendidikan:** Kelas X PPLG 1 (Pengembangan Perangkat Lunak dan Gim), SMKN 11 Semarang
 - **Domisili:** Semarang, Indonesia
-- **Lingkungan Kerja:** Kali Linux, Windows, VS Code
+- **Sistem Operasi & Tools:** Kali Linux, Windows, VS Code
 - **Bidang Garapan:** Aplikasi web interaktif, prototipe game di Unity, skrip Python, serta desain grafis berkarakter kontras tinggi.
 
 ---
@@ -31,13 +31,13 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,cs,unity,kali,git,github,supabase,vscode&perline=6" alt="Core Skills" />
+<img src="https://skillicons.dev/icons?i=html,css,js,python,cs,unity,kali,windows,git,github,supabase,vscode&perline=6" alt="Core Skills" />
 
 </div>
 
 - **Web:** HTML5, CSS3, JavaScript
 - **Game & Pemrograman:** Python, C#, Unity
-- **Sistem & Tools:** Kali Linux, Git, GitHub, VS Code
+- **OS & Tools:** Kali Linux, Windows, Git, GitHub, VS Code
 - **Backend & Database:** Supabase
 
 ---
