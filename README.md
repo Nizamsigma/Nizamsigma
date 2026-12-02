@@ -20,7 +20,7 @@
 
 ## Tentang Saya
 
-- **Nama:** Muhammad Nizam Al Jabbar Hidayatulloh (`ZamzxReall` / `Fl4XO`)
+- **Nama:** Muhammad Nizam Al Jabbar Hidayatulloh (`ZamzxReall` / `NizamKalcer`)
 - **Jenjang:** Kelas **X PPLG 1** (Pengembangan Perangkat Lunak dan Gim)
 - **Lingkungan Kerja:** Kali Linux, Windows, & VS Code
 - **Fokus:** Pengembangan web, pembuatan gim di Unity, skrip Python, serta desain grafis & visual bergaya kontras tinggi.
