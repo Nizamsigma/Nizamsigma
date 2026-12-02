@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Animated Typing Header -->
-<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=28&duration=2800&pause=1000&color=EF4444&center=true&vCenter=true&width=660&lines=Hi%2C+I'm+Nizam+(ZamzxReall)+%E2%9C%A6;X+PPLG+1+%E2%80%A2+Web%2C+Unity+Game+%26+Kali+Linux;Building+Interactive+Projects+%26+Visuals" alt="Typing Header" />
+<!-- Banner Kaneki Ken (ZamzxKalcer) -->
+<img src="https://raw.githubusercontent.com/Nizamsigma/Nizamsigma/main/assets/zamzxkalcer_banner.png" alt="ZamzxKalcer Banner" width="100%" />
 
 <p align="center">
   <b>Pelajar X PPLG 1 di Semarang yang membangun web interaktif, prototipe game, dan aset visual dengan eksekusi langsung.</b>
@@ -20,7 +20,7 @@
 
 ## Tentang Saya
 
-- **Nama:** Muhammad Nizam Al Jabbar Hidayatulloh (`ZamzxReall` / `NizamKalcer`)
+- **Nama:** Muhammad Nizam Al Jabbar Hidayatulloh (`ZamzxReall` / `Fl4XO`)
 - **Jenjang:** Kelas **X PPLG 1** (Pengembangan Perangkat Lunak dan Gim)
 - **Lingkungan Kerja:** Kali Linux, Windows, & VS Code
 - **Fokus:** Pengembangan web, pembuatan gim di Unity, skrip Python, serta desain grafis & visual bergaya kontras tinggi.
@@ -46,7 +46,7 @@
 
 ## Showcase & Visuals
 
-<!-- Ganti ./assets/showcase.png dengan path gambar milikmu sendiri di dalam repo -->
+<!-- Ganti ./assets/showcase.png dengan path gambar milikmu sendiri di dalam repo jika ada -->
 <p align="center">
   <img src="./assets/showcase.png" alt="Project Showcase" width="680" />
 </p>
